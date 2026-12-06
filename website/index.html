@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f8f3">
+<meta name="description" content="Explore Foldmark, a browser-based text summarization studio featuring a custom-trained Seq2Seq LSTM, sentence extraction, and held-out model evaluation.">
+<meta property="og:title" content="Foldmark — Text summarization studio">
+<meta property="og:description" content="Try a trained recurrent neural network and explore the experiment behind its summaries.">
+<meta property="og:type" content="website"><meta property="og:image" content="/art.webp">
+<title>Foldmark — Text summarization studio</title>
+<link rel="icon" href="./favicon.png"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script></head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="shell top">
+  <a class="brand" href="#studio" aria-label="Foldmark home"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>Foldmark</a>
+  <nav aria-label="Main navigation"><a href="#studio" aria-current="page">Studio</a><a href="#evaluation">Evaluation</a><a href="#project">Project</a></nav>
+  <a class="source" href="https://github.com/nitinmohan18/text-summarizer"><span aria-hidden="true">〈/〉</span> Source code</a>
+</header>
+<main id="content" class="shell" tabindex="-1">
+<section id="studio" class="view">
+  <div class="hero">
+    <div class="intro"><div class="kicker"><i class="swatch"></i> Text summarization lab</div>
+      <h1>The short<br><em>version.</em></h1>
+      <p>Turn an article into a short read. Explore sentence extraction and a neural network trained from scratch.</p>
+    </div>
+    <figure class="hero-art"><img src="./art.webp" alt="A folded stack of chartreuse and lavender paper"></figure>
+  </div>
+  <div class="section-head"><h2>Summarization studio</h2><span class="device">Runs on your device</span></div>
+  <div class="workspace">
+    <section class="panel editor"><div class="panel-head"><h3><label for="article">Source text</label></h3><button id="example" class="quiet">Load example</button></div>
+      <textarea id="article" maxlength="60000" placeholder="Paste your article here…" spellcheck="false" aria-describedby="count"></textarea>
+      <div class="counter"><span id="count">0 words</span><button id="clear" class="text-btn" disabled>Clear</button></div>
+      <div class="controls"><label for="method">Method<select id="method"><option value="extract">Key sentences</option><option value="rnn">Seq2Seq LSTM</option></select></label>
+      <button class="primary" id="generate">Summarize</button></div>
+    </section>
+    <section class="panel output"><div class="panel-head"><h3>Summary</h3><button class="quiet" id="copy" disabled>Copy</button></div>
+      <div id="empty" class="empty"><i class="paper-symbol" aria-hidden="true"></i><strong>Your summary appears here</strong><span>Add text and select Summarize.</span></div>
+      <div id="answer" hidden><p id="generated"></p><p id="details"></p></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+</section>
+<section id="evaluation" class="view secondary" hidden>
+  <div class="kicker"><i class="swatch"></i> Model evaluation</div><h1>The results.</h1>
+  <p class="lede">How well does the recurrent model capture the reference summary? Compare its scores with the first sentence of each held-out article.</p>
+  <div id="numbers" class="metrics"></div>
+  <div class="report-grid"><section class="panel report"><h2>Held-out performance</h2>
+    <p>Mean per-article ROUGE F1 on a 0–1 scale. Higher scores indicate more overlap with the reference.</p>
+    <table><thead><tr><th>Metric</th><th>LSTM</th><th>First sentence</th></tr></thead><tbody id="scores"></tbody></table>
+  </section><section class="panel report"><h2>Learning curve</h2><p>Cross-entropy per target token across training epochs.</p>
+    <img src="./loss.png" class="chart" alt="Training and validation loss decrease across ten epochs. Epoch ten has the lowest validation loss."></section></div>
+  <section class="note"><h2>What the scores miss</h2><p>The LSTM produced 41 distinct summaries across 500 articles. Every prediction contained an unknown-word marker. It sometimes introduced an arrest in stories about unrelated events. Sentence extraction is available in the studio for a source-grounded comparison.</p></section>
+</section>
+<section id="project" class="view secondary" hidden>
+  <div class="kicker"><i class="swatch"></i> Project notes</div><h1>Inside Foldmark.</h1>
+  <p class="lede">A natural language processing portfolio project that follows a news article from tokenization to a generated summary.</p>
+  <div class="project-grid"><section class="panel report"><h2>How it works</h2><dl>
+    <dt>Tokenize the article</dt><dd>Normalize the text and map tokens to a shared 6,000-entry vocabulary learned from training examples.</dd>
+    <dt>Encode the source</dt><dd>An LSTM reads up to 150 tokens and passes its final hidden and cell states to the decoder.</dd>
+    <dt>Generate the summary</dt><dd>The decoder chooses one token at a time, stopping at the end token or after 40 steps.</dd>
+  </dl></section>
+  <section class="panel report tinted"><h2>Built for the browser</h2><p>The original model was trained in PyTorch on XSum news articles. Its exported weights power the live demo in a background worker. Your article stays in this browser tab.</p><p>The separate key-sentence method ranks sentences by the frequency of their content words and presents the selected sentences in their original order.</p>
+  <a class="inline-link" href="https://github.com/nitinmohan18/text-summarizer">Explore the repository</a></section></div>
+  <div class="note"><h2>Training &amp; evaluation</h2><p>Training used 5,000 articles with 500 each for validation and testing. Validation loss determined which checkpoint was used in the studio.</p><a href="#evaluation" class="inline-link">View evaluation</a></div>
+</section>
+</main>
+<footer class="shell"><span>Foldmark</span><span>Seq2Seq text summarization</span><a href="#project">About the project</a></footer>
+</body></html>

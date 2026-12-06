@@ -1,5 +1,24 @@
 # Text summarization using a Seq2Seq RNN
 
+## Foldmark portfolio website
+
+The [website](website/index.html) runs the trained LSTM and a separate key-sentence extractor entirely in the browser. Its Evaluation view includes the held-out scores and learning curve. The Project view explains how the model was built.
+
+From the repository root, start a local preview with `python -m http.server 4187 --bind 127.0.0.1 --directory website`, then open [the studio](http://127.0.0.1:4187/).
+
+### Deploy on Vercel
+
+1. Commit and push the entire `website/` directory to your repository, including `website/model/weights.bin`.
+2. Import the repository as a new Vercel project. Set **Root Directory** to `website` and **Framework Preset** to **Other**.
+3. Leave the build and install commands empty. The included `vercel.json` sets the static output directory to `.`. Click **Deploy**.
+4. Add the production URL as the **Live demo** link on your portfolio project card. The same URL with `/#evaluation` opens the results directly.
+
+The browser downloads the model weights on the first LSTM request. Deployment requires no Python runtime, external inference service, or API key. To refresh the export after retraining the bundled CPU experiment, run `.\.venv\Scripts\python.exe tools\export_web_model.py` from the repository root. [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build)
+
+**Portfolio description**
+
+Foldmark is a browser-based text summarization studio. I trained an encoder–decoder LSTM in PyTorch on 5,000 news articles, exported its weights for local inference in JavaScript, and built an interactive evaluation page comparing its results against a first-sentence baseline.
+
 Train an English news summarizer from scratch and explore its predictions in [the project notebook](Seq2Seq_Text_Summarization.ipynb). The bundled CPU experiment includes the LSTM weights, vocabulary, and held-out predictions. The notebook can generate a summary from a pasted article without downloading XSum or retraining.
 
 ## Results from the bundled experiment
