@@ -1,4 +1,4 @@
-@font-face{font-family:DM Sans;src:url("./dm-sans.ttf");font-display:swap}
+@font-face{font-family:DM Sans;src:url("./dm-sans.woff2");font-display:swap}
 :root{--ink:#20211e;--muted:#585b54;--paper:#f8f8f3;--line:#c9cbc1;--lime:#cafa69;--violet:#dfd4fc;color:var(--ink);background:var(--paper);font-family:"DM Sans",Arial,sans-serif}
 *{box-sizing:border-box}body{margin:0}button,select,textarea{font:inherit;color:inherit}button,a,select{touch-action:manipulation}a{color:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.48}
 button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6444b5;outline-offset:3px}[hidden]{display:none!important}

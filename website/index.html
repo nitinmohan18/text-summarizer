@@ -23,12 +23,12 @@
       <h1>The short<br><em>version.</em></h1>
       <p>Turn an article into a short read. Explore sentence extraction and a neural network trained from scratch.</p>
     </div>
-    <figure class="hero-art"><img src="./art.webp" alt="A folded stack of chartreuse and lavender paper"></figure>
+    <figure class="hero-art"><img src="./art.webp" width="1024" height="640" fetchpriority="high" alt="A folded stack of chartreuse and lavender paper"></figure>
   </div>
   <div class="section-head"><h2>Summarization studio</h2><span class="device">Runs on your device</span></div>
   <div class="workspace">
     <section class="panel editor"><div class="panel-head"><h3><label for="article">Source text</label></h3><button id="example" class="quiet">Load example</button></div>
-      <textarea id="article" maxlength="60000" placeholder="Paste your article here…" spellcheck="false" aria-describedby="count"></textarea>
+      <textarea id="article" maxlength="60000" placeholder="Paste an English article here…" spellcheck="false" aria-describedby="count"></textarea>
       <div class="counter"><span id="count">0 words</span><button id="clear" class="text-btn" disabled>Clear</button></div>
       <div class="controls"><label for="method">Method<select id="method"><option value="extract">Key sentences</option><option value="rnn">Seq2Seq LSTM</option></select></label>
       <button class="primary" id="generate">Summarize</button></div>
@@ -48,7 +48,8 @@
     <p>Mean per-article ROUGE F1 on a 0–1 scale. Higher scores indicate more overlap with the reference.</p>
     <table><thead><tr><th>Metric</th><th>LSTM</th><th>First sentence</th></tr></thead><tbody id="scores"></tbody></table>
   </section><section class="panel report"><h2>Learning curve</h2><p>Cross-entropy per target token across training epochs.</p>
-    <img src="./loss.png" class="chart" alt="Training and validation loss decrease across ten epochs. Epoch ten has the lowest validation loss."></section></div>
+    <img src="./loss.png" loading="lazy" decoding="async" class="chart" alt="Training and validation loss decrease across ten epochs. Epoch ten has the lowest validation loss."></section></div>
+  <section class="note"><h2>How key sentences compare</h2><p>On the same 500 articles, the studio’s key-sentence method scored <strong>0.1937 ROUGE-1</strong>, <strong>0.0282 ROUGE-2</strong>, and <strong>0.1263 ROUGE-L</strong>. It selects up to three sentences, so its output can be longer than the first-sentence baseline.</p></section>
   <section class="note"><h2>What the scores miss</h2><p>The LSTM produced 41 distinct summaries across 500 articles. Every prediction contained an unknown-word marker. It sometimes introduced an arrest in stories about unrelated events. Sentence extraction is available in the studio for a source-grounded comparison.</p></section>
 </section>
 <section id="project" class="view secondary" hidden>
@@ -59,7 +60,7 @@
     <dt>Encode the source</dt><dd>An LSTM reads up to 150 tokens and passes its final hidden and cell states to the decoder.</dd>
     <dt>Generate the summary</dt><dd>The decoder chooses one token at a time, stopping at the end token or after 40 steps.</dd>
   </dl></section>
-  <section class="panel report tinted"><h2>Built for the browser</h2><p>The original model was trained in PyTorch on XSum news articles. Its exported weights power the live demo in a background worker. Your article stays in this browser tab.</p><p>The separate key-sentence method ranks sentences by the frequency of their content words and presents the selected sentences in their original order.</p>
+  <section class="panel report tinted"><h2>Built for the browser</h2><p>The original model was trained in PyTorch on XSum news articles. Its exported weights power the live demo in a background worker. Your article stays in this browser tab.</p><p>The separate key-sentence method ranks sentences using shared content words, lead position, and coverage of new details and presents the selected sentences in their original order.</p>
   <a class="inline-link" href="https://github.com/nitinmohan18/text-summarizer">Explore the repository</a></section></div>
   <div class="note"><h2>Training &amp; evaluation</h2><p>Training used 5,000 articles with 500 each for validation and testing. Validation loss determined which checkpoint was used in the studio.</p><a href="#evaluation" class="inline-link">View evaluation</a></div>
 </section>

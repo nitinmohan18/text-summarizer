@@ -8,12 +8,20 @@ From the repository root, start a local preview with `python -m http.server 4187
 
 ### Deploy on Vercel
 
-1. Commit and push the entire `website/` directory to your repository, including `website/model/weights.bin`.
+1. Commit and push the entire `website/` directory to your repository, including the versioned weights file in `website/model/`.
 2. Import the repository as a new Vercel project. Set **Root Directory** to `website` and **Framework Preset** to **Other**.
 3. Leave the build and install commands empty. The included `vercel.json` sets the static output directory to `.`. Click **Deploy**.
 4. Add the production URL as the **Live demo** link on your portfolio project card. The same URL with `/#evaluation` opens the results directly.
 
 The browser downloads the model weights on the first LSTM request. Deployment requires no Python runtime, external inference service, or API key. To refresh the export after retraining the bundled CPU experiment, run `.\.venv\Scripts\python.exe tools\export_web_model.py` from the repository root. [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build)
+
+### Web performance and quality
+
+The worker expands losslessly compressed weights once, then uses WebAssembly SIMD for matrix multiplication. A JavaScript kernel handles browsers without SIMD. The versioned weight file supports immutable caching across visits. The checked-in module can be rebuilt with WABT using `wat2wasm tools/matvec.wat -o website/matvec.wasm`. Run `node tools/verify-web.mjs` to compare both implementations with the bundled review predictions.
+
+On this Windows machine, a local Node benchmark over the 500 held-out articles measured median inference at 69.8 ms before and 6.3 ms after optimization. The corresponding 95th percentiles were 102.1 ms and 9.4 ms. These are compute timings after model initialization. They exclude network time. All 500 SIMD predictions matched the original PyTorch outputs.
+
+The updated extractor favors news leads, shared topic words, and coverage of distinct details. It removes duplicate sentences and preserves source order. On the same 500 test articles, ROUGE-1 F1 increased from 0.1787 to 0.1937 and ROUGE-L from 0.1228 to 0.1263. ROUGE-2 decreased from 0.0305 to 0.0282.
 
 **Portfolio description**
 

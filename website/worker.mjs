@@ -9,11 +9,14 @@ async function readAsset(path) {
 self.onmessage = async ({data}) => {
   try {
     if (!predict) {
-      const [metadata, weights] = await Promise.all([
+      const [metadata, module] = await Promise.all([
         readAsset("./model/model.json").then(r => r.json()),
-        readAsset("./model/weights.bin").then(r => r.arrayBuffer())
+        readAsset("./matvec.wasm").then(r => r.arrayBuffer()).then(b => WebAssembly.compile(b)).catch(() => null)
       ]);
-      predict = loadModel(metadata, weights);
+      const packed = await readAsset("./model/" + metadata.weightsFile);
+      const stream = packed.body.pipeThrough(new DecompressionStream("gzip"));
+      const weights = await new Response(stream).arrayBuffer();
+      predict = loadModel(metadata, weights, module);
     }
     self.postMessage({result: predict(data)});
   } catch (error) {
