@@ -1,0 +1,22 @@
+{
+  "test_count": 500,
+  "empty_generations": 0,
+  "stop_reasons": {
+    "end_token": 500
+  },
+  "metric": "rouge-score 0.1.2, default tokenizer, Porter stemming, mean per-article F1 on a 0–1 scale",
+  "mean_f1": {
+    "model": {
+      "rouge1": 0.12769871980290343,
+      "rouge2": 0.012133287407093468,
+      "rougeL": 0.11240053664463928
+    },
+    "baseline": {
+      "rouge1": 0.15361926829713532,
+      "rouge2": 0.016380246475538183,
+      "rougeL": 0.11359582624692866
+    }
+  },
+  "review_seed": 42,
+  "review_sample_size": 30
+}

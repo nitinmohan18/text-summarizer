@@ -1,0 +1,53 @@
+{
+  "dataset": "EdinburghNLP/xsum",
+  "revision": "7d4d486c2f8ef850b1a11aead99b894ff3dd7da9",
+  "tokenizer": "nfkc-lower-word-punct-v1",
+  "config": {
+    "seed": 42,
+    "train": 5000,
+    "validation": 500,
+    "test": 500,
+    "vocab_cap": 6000,
+    "max_source": 150,
+    "max_steps": 40,
+    "embedding": 64,
+    "hidden": 96,
+    "batch_size": 32,
+    "epochs": 10,
+    "learning_rate": 0.002
+  },
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "python": "3.13.13",
+  "optimizer": "Adam",
+  "teacher_forcing": 1.0,
+  "gradient_clip_norm": 1.0,
+  "vocabulary_size": 6000,
+  "special_tokens": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<bos>": 2,
+    "<eos>": 3
+  },
+  "audit": {
+    "train": {
+      "count": 5000,
+      "skipped_empty": 2,
+      "source_truncated_fraction": 0.8366,
+      "target_truncated_fraction": 0.0138
+    },
+    "validation": {
+      "count": 500,
+      "skipped_empty": 1,
+      "source_truncated_fraction": 0.838,
+      "target_truncated_fraction": 0.008
+    },
+    "test": {
+      "count": 500,
+      "skipped_empty": 0,
+      "source_truncated_fraction": 0.834,
+      "target_truncated_fraction": 0.004
+    }
+  },
+  "split_ids_disjoint": true
+}

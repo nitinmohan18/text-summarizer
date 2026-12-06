@@ -1,0 +1,9 @@
+torch>=2.5,<3
+pyarrow>=17
+matplotlib>=3.8
+rouge-score==0.1.2
+nbconvert>=7
+ipykernel>=6
+ipywidgets>=8
+filelock>=3
+notebook>=7

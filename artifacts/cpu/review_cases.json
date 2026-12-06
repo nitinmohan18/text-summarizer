@@ -1,0 +1,722 @@
+[
+  {
+    "id": "39569664",
+    "reference": "A US student has been charged with smearing peanut butter in the face of an undergraduate who has a potentially deadly allergy.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 430,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "dale merza, 20, is charged with misdemeanour hazing after the alleged attack last october on andrew seely, 19, at central michigan university.",
+    "scores": {
+      "model": {
+        "rouge1": 0.33333333333333326,
+        "rouge2": 0.11764705882352941,
+        "rougeL": 0.2777777777777778
+      },
+      "baseline": {
+        "rouge1": 0.13636363636363635,
+        "rouge2": 0.047619047619047616,
+        "rougeL": 0.13636363636363635
+      }
+    },
+    "article": "Dale Merza, 20, is charged with misdemeanour hazing after the alleged attack last October on Andrew Seely, 19, at Central Michigan University.\nMr Seely, who was sleeping at the time of the incident, sought medical treatment for serous facial swelling.\nThe accused could get 93 days in jail and a $1,000 (Â£800) fine if convicted.\nMr Merza's legal representative told the Detroit Free Press his client, who was charged on Friday in Isabella County District Court, was innocent.\n\"This case has been blown way out of proportion by the individual's family members, who were not present and don't have any of the facts,\" lawyer Bruce Leach told the newspaper.\nIt is an induction ritual meted out typically to new members of the US college men and women's social clubs known as fraternities and sororities, but also to military recruits.\nThe practice can include physical violence, sexual coercion, forced alcohol consumption, or degrading and dangerous \"pranks\" such as forcing people to eat vile food mixtures or consume large amounts of water.\nIt is illegal in most US states, amounting usually to a misdemeanour charge, unless there are serious injuries.\nThere has been a nationwide crackdown on hazing after high-profile deaths including that of Florida A&M University drumming student Robert Champion.\nWhy is hazing so common?\nMr Seely was targeted at an off-campus fraternity house, Alpha Chi Rho, which was sanctioned in 2011 for hazing incidents.\nHis mother, Teresa Seely, wrote about the alleged hazing in a viral Facebook post in March, saying: \"He could have been killed.\"\nThe accounting student only told his family what had happened months afterwards. He blamed the incident for his decision to leave the college.\nThe teenager's father, Paul Seely, told CBS News his son could have been killed if the peanut butter had entered his mouth.\nThe Seely family said their son had made known to other members of the fraternity that he had a severe peanut allergy, for which he carries medication.\nThe National Fraternity of Alphi Chi Rho condemned the incident, saying it did not condone such behaviour.\n\"Alpha Chi Rho is appalled and upset by the actions taken by individuals against Andrew Seely,\" said its statement."
+  },
+  {
+    "id": "40432062",
+    "reference": "Cladding from 120 high-rise buildings in 37 local authority areas in England has now failed fire safety tests, the prime minister has said.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 389,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "theresa may told the commons it was a 100% failure rate, as all of the samples submitted so far since the grenfell tower fire had failed.",
+    "scores": {
+      "model": {
+        "rouge1": 0.15789473684210525,
+        "rouge2": 0.0,
+        "rougeL": 0.10526315789473685
+      },
+      "baseline": {
+        "rouge1": 0.12000000000000001,
+        "rouge2": 0.0,
+        "rougeL": 0.04
+      }
+    },
+    "article": "Theresa May told the Commons it was a 100% failure rate, as all of the samples submitted so far since the Grenfell Tower fire had failed.\nShe urged local authorities and housing associations to \"get on with the fire safety checks\".\nAt least 79 people are feared to have been killed in the blaze on 14 June.\nMeanwhile, regulator NHS Improvement said it has written to all NHS trusts and foundation trusts  to ask them to carry out urgent fire safety checks.\nThere are 36 organisations that need additional support to find out if they have cladding similar to Grenfell, it said, and fire safety tests on building material is expected to be completed \"by early next week\".\nMrs May told MPs that she expects to name a judge to head the public inquiry into the disaster soon.\nShe said 282 temporary properties had been identified for residents of the tower, 132 families have had their needs assessed and there have been 65 offers of temporary accommodation.\nThe government has made almost Â£1.25m of discretionary payments and will be giving an extra Â£1m to a local group of charities, trusts and foundations, Mrs May said.\nLabour leader Jeremy Corbyn said the tragedy had \"exposed the disastrous effect of austerity\" and said: \"Fewer inspectors, fewer building control inspectors, fewer planning inspectors - we all pay a price.\"\nThe blaze, which started in a fridge-freezer, destroyed 151 homes in the north Kensington block and in the surrounding area of the London Borough of Kensington and Chelsea.\nQuestions were raised about the cladding used on Grenfell in the immediate aftermath of the disaster and a nation-wide operation has taken place to identify and test buildings with similar cladding.\nIt has emerged that London Fire Brigade issued a warning to all 33 London councils about panels attached to the exterior of buildings in May this year, in a letter seen by the BBC.\nOn Tuesday, Mrs May said there should be a \"major national investigation\" into the use of cladding on high-rise towers."
+  },
+  {
+    "id": "26467450",
+    "reference": "Promotion from the Conference Premier could start Luton Town's resurgence to the Premier League, says managing director Gary Sweet.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 576,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "the hatters, a top - flight side 22 years ago, are 14 points clear at the top of the conference premier, a league they have been in since 2009 after 89 years in the football league.",
+    "scores": {
+      "model": {
+        "rouge1": 0.058823529411764705,
+        "rouge2": 0.0,
+        "rougeL": 0.058823529411764705
+      },
+      "baseline": {
+        "rouge1": 0.18181818181818182,
+        "rouge2": 0.07547169811320754,
+        "rougeL": 0.18181818181818182
+      }
+    },
+    "article": "The Hatters, a top-flight side 22 years ago, are 14 points clear at the top of the Conference Premier, a league they have been in since 2009 after 89 years in the Football League.\nSweet told Late Kick Off East: \"If you compare us to clubs that have been at a low level but are now in the Premier League and Championship - there are no boundaries for what we can achieve.\"\nLate Kick Off East will be assessing the impact of dropping out of the Football League and the difficulty of getting back up.\nThe team will take a close look at Luton and Cambridge United, as well as the difficulties facing Northampton Town should they fail in their bid to survive in League Two.\nWatch Late Kick Off in the East of England on BBC One on Monday, 10 March at 23:20 GMT or on the iPlayer for seven days after\nChampionship clubs Yeovil and Doncaster were playing non-league football as recently as 2002-03, while Premier League sides Swansea and Hull have played in League Two in the past decade.\nThe Hatters have been a prime example of how difficult it is to come straight back up after dropping into the Conference.\nTheir Football League status ended five seasons ago, brought on by a 30-point deduction for paying agents through a third party and failing to come out of administration.\nIt was a third relegation in as many seasons for the stricken club.\nA consortium, fronted by TV presenter Nick Owen, who is now Hatters chairman, and with Sweet on board, took over the club in 2008 and have eradicated the mismanagement that exacerbated the team's swift decline.\nBut while progress has been made in off-field affairs, four managers have tried and failed to win that elusive promotion.\nThe Hatters are playing down the near-inevitability of succeeding this time around, but boss John Still would have to surrender a 14-point lead at the top of the table if the Bedfordshire club are not to go up automatically.\n\"It means an awful lot more than just one league to us,\" said Sweet.\n\"We feel it is the beginning of a resurgence.\n\"We've done everything we possibly can, all the preparation is there, we just want to keep winning matches and for that green light to go. We think we can actually spin on a bit.\n\"League Two is not the destiny of course, without appearing to be arrogant.\n\"We took over the club in 2008 with the vision that we had 12 years to put it back into a position where we would be comfortable, where we feel our natural position in the pyramid would be.\n\"That's not League Two - and that's no disrespect to League Two. We've served our time and I just think when we get back into League Two it will give us a bit more of an ambition.\"\nLate Kick Off will be on every Monday until the end of the season, covering the teams in your region. Get involved on Twitter @latekickoffeast"
+  },
+  {
+    "id": "38422560",
+    "reference": "The mother of a boy who died after being hit by a car says allowing her \"tremendous\" son's organs to be donated will let him \"continue to help others\".",
+    "summary": "a man has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 194,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "zachary barker, nine, died in hospital after the collision in spring gardens, leek, in staffordshire, last saturday.",
+    "scores": {
+      "model": {
+        "rouge1": 0.0851063829787234,
+        "rouge2": 0.0,
+        "rougeL": 0.0851063829787234
+      },
+      "baseline": {
+        "rouge1": 0.12765957446808512,
+        "rouge2": 0.0,
+        "rougeL": 0.0851063829787234
+      }
+    },
+    "article": "Zachary Barker, nine, died in hospital after the collision in Spring Gardens, Leek, in Staffordshire, last Saturday.\nHis mother Stephanie said she wanted others to \"benefit from his short life\".\nShe said transplants meant \"even in death\" he could carry on helping.\nMore updates on this story and others in Staffordshire\nIn a statement released by police, she said: \"Zachary was just a lovely lad, full of life and joy. The whole family are devastated by the loss and we cannot believe that we will not see him again.\n\"He will remain in our hearts, thoughts and memories forever.\n\"We took the decision to allow his organs to be used for transplant, so that others may benefit from his short life.\n\"He was a tremendous son who was always willing to help everyone and even in death, he will continue to help others\".\nPolice said a friend of the family has set up a Just Giving page to assist with the cost of the funeral."
+  },
+  {
+    "id": "36874565",
+    "reference": "Welsh former world champion Nathan Cleverly believes his world title fight against Juergen Braehmer can be a turning point in his career.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> of the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 392,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "cleverly, 29, will face braehmer for the wba regular light - heavyweight belt in germany on 1 october.",
+    "scores": {
+      "model": {
+        "rouge1": 0.10256410256410256,
+        "rouge2": 0.0,
+        "rougeL": 0.10256410256410256
+      },
+      "baseline": {
+        "rouge1": 0.15384615384615383,
+        "rouge2": 0.0,
+        "rougeL": 0.15384615384615383
+      }
+    },
+    "article": "Cleverly, 29, will face Braehmer for the WBA regular light-heavyweight belt in Germany on 1 October.\nThe Welshman's three career defeats have all come in his last six bouts.\n\"This is a must-win for me - I'm confident I can upset the champion,\" said Cleverly. \"I believe this is my opportunity to turn things around.\"\nCleverly and Braehmer were due to meet in 2011 before an eye injury forced Braehmer to withdraw.\nThe German will be aiming for a seventh successful defence of his title, while Cleverly lost his WBO crown in 2013 when he was stopped by Sergey Kovalev.\nAsked if this would be his last world title fight if he lost to Braehmer, Cleverly told BBC Radio Wales Sport: \"Possibly so and probably so.\n\"I knew the world title opportunity would come back around.\n\"Sometimes you hit those plateaus - you peak and then have a bit of a flat period. But I think I've got through that and the best is yet to come.\"\nThe WBA super world light-heavyweight title - the body's top honour in this weight division - is held by Kovalev.\nCleverly's last fight was a points defeat by Andrej Fonfara in Chicago in October 2015, though he was encouraged by his performance.\n\"We [Cleverly and Braehmer] were meant to fight three times in the past but he never fancied the challenge when I was at the peak of my game and had a lot of hunger and fire,\" he added.\n\"Maybe he's taken the fight now thinking I've had a quiet couple of years and gone off the boil.\n\"Maybe he's thinking this is his opportunity to beat me but, as I showed in my last fight, the fire is coming back.\n\"I'm looking to become a two-time champion and I'm going to grab it with both hands.\n\"It's notoriously difficult for boxers in Germany against the home fighters, but I'm confident that I'm not just going to win, I'm going to win emphatically and take it out of everyone's hands.\""
+  },
+  {
+    "id": "40418395",
+    "reference": "Huddersfield head coach David Wagner has signed a new two-year deal after guiding the club to the Premier League for the first time.",
+    "summary": "a man has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 159,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "wagner, 46, was appointed on a 12 - month rolling contract in november 2015.",
+    "scores": {
+      "model": {
+        "rouge1": 0.09756097560975609,
+        "rouge2": 0.0,
+        "rougeL": 0.09756097560975609
+      },
+      "baseline": {
+        "rouge1": 0.10810810810810811,
+        "rouge2": 0.0,
+        "rougeL": 0.10810810810810811
+      }
+    },
+    "article": "Wagner, 46, was appointed on a 12-month rolling contract in November 2015.\nAfter a 19th-placed finish in the German's first season, the ex-Borussia Dortmund II coach led the Terriers to fifth last term before beating Reading in the Championship play-off final.\nWagner's assistant Christophe Buehler has also signed a new contract.\nHuddersfield's first Premier League game is away to Crystal Palace on Saturday, 12 August.\nThe club have signed Belgian striker Laurent Depoitre and Australia midfielder Aaron Mooy, for a club-record fee, so far this summer.\nChairman Dean Hoyle told BBC Radio Leeds: \"Without David being the coach of this football club last year, Huddersfield Town would not be in the Premier League. He defied all odds.\n\"The contract is a reward for the loyalty he has given the club.\""
+  },
+  {
+    "id": "32283758",
+    "reference": "A Halfords customer's dashboard camera caught a mechanic speeding in his car while it was booked in for an MOT.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 20,
+    "input_tokens": 315,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "shaun ingram from saltash booked his ford focus st in for a major service at halfords autocentre in plymouth in march.",
+    "scores": {
+      "model": {
+        "rouge1": 0.20512820512820512,
+        "rouge2": 0.0,
+        "rougeL": 0.20512820512820512
+      },
+      "baseline": {
+        "rouge1": 0.3333333333333333,
+        "rouge2": 0.05000000000000001,
+        "rougeL": 0.19047619047619047
+      }
+    },
+    "article": "Shaun Ingram from Saltash booked his Ford Focus ST in for a major service at Halfords Autocentre in Plymouth in March.\nOn its return he discovered the dashboard camera recorded footage of his car being driven 57 mph in a 30 mph zone.\nHalfords said the mechanic was a temporary employee who had been let go.\nAfter the complaint the company has apologised and offered to refund the Â£255 for the MOT and service.\nMr Ingram said the camera was in plain sight on the windscreen and was not left on to \"catch anybody out\" during the service.\nThe camera recorded almost seven hours of footage including the mechanic swearing and talking about test-driving the car.\nMr Ingram said: \"When I saw the footage I was left open-mouthed. The mechanic was abusing my car and my trust.\n\"As a nationwide company I thought I had nothing to worry about. I feel very let down.\"\nThe regional manager for Halfords Autocentres, Daren Stone, told Mr Ingram that the mechanic's behaviour was unacceptable.\nHe said: \"He drove your car in what I can only describe as an appalling manner.\n\"I do not and will never condone that level of pure neglect which is why the mechanic in question has been removed from working within the Halfords Autocentre Group.\"\nMr Ingram said: \"From now on I will always wait by the car whilst it is being serviced.\"\nA spokesperson for Halfords head office said: \"We are looking into the full details of the incident and will deal with this issue internally as a matter of urgency to ensure this type of incident does not occur again in the future.\""
+  },
+  {
+    "id": "36039295",
+    "reference": "A bridge in County Durham has closed after inspectors identified \"issues with its structural integrity\".",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 125,
+    "used_tokens": 125,
+    "truncated": false,
+    "baseline": "traffic and pedestrians have been banned from deerness bridge, between ushaw moor and new brancepeth.",
+    "scores": {
+      "model": {
+        "rouge1": 0.20689655172413796,
+        "rouge2": 0.0,
+        "rougeL": 0.1379310344827586
+      },
+      "baseline": {
+        "rouge1": 0.06666666666666667,
+        "rouge2": 0.0,
+        "rougeL": 0.06666666666666667
+      }
+    },
+    "article": "Traffic and pedestrians have been banned from Deerness Bridge, between Ushaw Moor and New Brancepeth.\nDurham County Council said the closure would last at least a month and signed diversions were in place.\nAlternative arrangements were being made for buses, including services to Durham Community Business College and St Leonard's School.\nJohn Reed, the council's head of technical services, said: \"We are now assessing whether we can undertake any temporary measures to address these issues and enable the road to reopen.\n\"At this stage we anticipate that the bridge will be closed for at least a month but we will have a better indication of timescales once this assessment has been completed.\""
+  },
+  {
+    "id": "32798693",
+    "reference": "High Street retailer Next has been hit with a £22.4m tax bill after a court found it diverted profits made in the UK offshore to avoid paying tax.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 477,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "next was found to have used a tax avoidance scheme called a rate - booster.",
+    "scores": {
+      "model": {
+        "rouge1": 0.2790697674418604,
+        "rouge2": 0.0975609756097561,
+        "rougeL": 0.23255813953488377
+      },
+      "baseline": {
+        "rouge1": 0.32558139534883723,
+        "rouge2": 0.0,
+        "rougeL": 0.18604651162790697
+      }
+    },
+    "article": "Next was found to have used a tax avoidance scheme called a rate-booster.\nThe court ruled Next diverted UK profits to foreign subsidiaries to claim tax relief on overseas profits.\nSuch schemes are a way in which firms avoid corporation tax on foreign profits that are then paid back to the UK parent firm.\nUnder rules designed to prevent double taxation of company profits, firms were able to claim credit for tax paid on money they made overseas.\nBut some companies were able to exploit the rules through the creation of artificial arrangements involving what HM Revenue & Customs (HMRC) referred to as \"complex circular movements of money between companies in the same group, so they can claim there has been double taxation\".\nKnown as rate-booster schemes, this enabled companies to avoid corporation tax by diverting profits made in the UK to foreign subsidiaries.\nThe foreign subsidiary then paid tax on those profits - often at a lower rate of corporation tax - before the profits were paid back to the UK parent company.\nFinally, the UK parent company received credits from HMRC for the tax already paid by its subsidiary.\nAs a result, companies were able to claim far more tax had been paid on their overseas profits than was actually the case.\nLegal changes in 2005 and 2009 mean rate-booster schemes are no longer possible or attractive, HMRC added.\nThe Next case is the second to reach court, following a 2013 ruling against P&O Ferries, although the firm appealed against the decision and an appeal judgement is outstanding.\nHMRC said about £130m in tax was at stake across 20 rate-booster cases, which were awaiting the P&O and Next decisions.\nAbout 70 rate-boosters have already been conceded by companies that wanted to avoid going to court. This has brought in more than £500m in tax, it added.\nHMRC's director general of business tax, Jim Harra, said: \"This case shows how HMRC takes effective action against big businesses that try to avoid paying tax through convoluted, artificial avoidance schemes. HMRC expects all businesses to steer well clear of such schemes.\"\nIn a statement, Next said it had paid the tax owed to HMRC \"some years ago\" and that this had been fully accounted for at the time.\nThe retailer described the dispute between itself and HMRC as \"a technical debate around complex legislation\" which had now been superseded. It added that current UK law generally allowed companies to \"repatriate their profits without a tax charge\"."
+  },
+  {
+    "id": "37553453",
+    "reference": "A West Midlands police officer who admitted sexually assaulting two women has been jailed for four years.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 20,
+    "input_tokens": 316,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "steven walters, 48, pleaded guilty to two counts of sexual assault at stafford crown court in september.",
+    "scores": {
+      "model": {
+        "rouge1": 0.17142857142857143,
+        "rouge2": 0.06060606060606061,
+        "rougeL": 0.17142857142857143
+      },
+      "baseline": {
+        "rouge1": 0.17647058823529413,
+        "rouge2": 0.0625,
+        "rougeL": 0.11764705882352941
+      }
+    },
+    "article": "Steven Walters, 48, pleaded guilty to two counts of sexual assault at Stafford Crown Court in September.\nChief Constable David Thompson said the case represented \"one of the worst violations of policing integrity I've ever seen\".\nWalters was also found guilty of gross misconduct at a disciplinary hearing on Monday and dismissed from the force.\nMore on this and other stories from Birmingham and the Black Country\nThe crimes took place between February and April 2015.\nWalters, who was based at Sutton Coldfield, approached a woman in her 20s, who he offered a lift home in his patrol car in the early hours.\nAfter a colleague asked the woman \"what she was doing at that time of night in that dress\", Walters placed his hand on her thigh when she was in the car, leaving the victim feeling \"creeped out\".\nIn the second assault, the court heard he touched the victim under her skirt in her own home while her children were in other rooms.\nHe attempted to kiss her face and neck, and also asked to be taken to a bedroom.\nSentencing, Judge Paul Glenn said Walters had shown no remorse, adding: \"The public are entitled to have faith in police officers and to trust them in the discharge of their powers and responsibilities.\n\"You exploited that trust and you have brought disgrace on yourself and indeed the force you served.\"\nDerrick Campbell, from the Independent Police Complaints Commission, praised the victims for their \"courage and bravery\" in reporting his crimes.\n\"[Walters] completely abused his position of trust by targeting and taking advantage of vulnerable women for his own sexual gratification,\" he said."
+  },
+  {
+    "id": "22932001",
+    "reference": "A British man has survived a fall from the 15th floor of a building in New Zealand, local media report.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 721,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "tom stilwell fell from his neighbour's balcony in his apartment block in auckland at 02: 00 local time on sunday (14: 00 gmt on saturday), reports said.",
+    "scores": {
+      "model": {
+        "rouge1": 0.2941176470588235,
+        "rouge2": 0.0,
+        "rougeL": 0.23529411764705882
+      },
+      "baseline": {
+        "rouge1": 0.16666666666666666,
+        "rouge2": 0.0,
+        "rougeL": 0.16666666666666666
+      }
+    },
+    "article": "Tom Stilwell fell from his neighbour's balcony in his apartment block in Auckland at 02:00 local time on Sunday (14:00 GMT on Saturday), reports said.\nHe was trying to lower himself onto his balcony, which was directly below his neighbour's, when he fell, police said.\nHis friends said that he had bone fractures and internal injuries, but was \"fine\" and \"a very lucky man\".\nHe was awake and laughing on Monday, but had no recollection of what happened, his friends told New Zealand newsgroup Fairfax Media.\n\"He looks alright,\" his flatmate, Beth Goodwin, said. \"It's more internal injuries. He's broken some bones in his ribs and neck but they're not important bones.\"\n\"The odds may be against it, but others have lived after even more dramatic plummets.\n\"Juliane Koepcke, 17, was flying over the Peruvian rainforest with her mother when her plane was hit by lightning. But she survived a two-mile (3.2km) fall.\n\"In January 1972, 22-year-old Yugoslav flight attendant Vesna Vulovic's plane exploded following a suspected terrorist bomb. The Guinness Book of Records recorded that Ms Vulovic plummeted 33,000ft (10,160m) before landing in snow.\"\nRead more\nIn a statement, New Zealand police said: \"It appears that the man was locked out of his 14th floor apartment. He fell while attempting to climb down the outside of the building from a 15th floor apartment directly above his, in an effort to gain access via his balcony.\"\nThere were \"no suspicious circumstances surrounding the fall\", the statement added.\nThe 20-year-old is said to be in New Zealand on a working holiday.\nMr Stilwell discovered he was locked out of his flat early on Sunday, and asked a neighbour if he could climb down from her balcony into his flat, his friends said.\nThe neighbour, Geraldine Bautista, told the New Zealand Herald that Mr Stilwell was \"a little tipsy\" but polite.\n\"I wasn't scared of him - he just requested 'Can you please let me jump off from the balcony? I will not bother you, just let me use your balcony.'\"\n\"I never thought he would really do that. In my mind I thought 'Okay, I'll just let you see that it's really impossible. I didn't think he'd jump, because it's really scary.\"\nHowever, he quickly pulled himself over the balcony railing before she could stop him, she said.\n\"I thought I was dreaming... it happened within seconds,\" she said. \"I couldn't even scream for help.\"\nMr Stilwell's fall was broken by the roof of an adjacent building, reportedly some 13 floors below.\nHe was taken to hospital in a critical condition, but was in a satisfactory condition by Monday, a hospital spokesperson said.\nDr Tony Smith, a medical director at St John, an emergency healthcare organisation, told the New Zealand Herald that a person's chances of survival were increased if they were able to break their fall on something.\nHowever, \"survival from falls of that height are extraordinarily unusual\", he said.\nIn December 2007, New York window cleaner Alcides Moreno plummeted 47 floors when cables holding the platform he and his brother were working on failed. His brother died but Mr Moreno made a full recovery, something doctors attributed in part to his escaping major head injuries.\nIn June 2010 a four-year-old boy escaped with minor injuries after falling from the 17th floor of a hotel in Miami. Joey Williams, who bounced off palm trees as he fell to the 10th-floor pool area, was sitting up in bed by the next day."
+  },
+  {
+    "id": "21509656",
+    "reference": "Photographs have emerged which are said to show the 12-year-old son of a Tamil rebel leader alive and well in custody less than two hours before he was shot dead.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 20,
+    "input_tokens": 487,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "they show balachandran prabhakaran, son of rebel leader velupillai prabhakaran, eating chocolate on a bench.",
+    "scores": {
+      "model": {
+        "rouge1": 0.08,
+        "rouge2": 0.0,
+        "rougeL": 0.08
+      },
+      "baseline": {
+        "rouge1": 0.25531914893617025,
+        "rouge2": 0.08888888888888889,
+        "rougeL": 0.2127659574468085
+      }
+    },
+    "article": "They show Balachandran Prabhakaran, son of rebel leader Velupillai Prabhakaran, eating chocolate on a bench.\nCampaigning group Journalists for Democracy in Sri Lanka says they are proof the boy was summarily executed.\nA military spokesman denied the allegations.\nHe said they were based on \"lies, half-truths and rumours\".\nJDS says analysis of the photographs' metadata shows they were taken by the same camera at 10:14 and 12:01 on 19 May 2009 - on the final day of Sri Lankan forces' bitter 26-year war against the Tigers.\nVelupillai Prabhakaran died at around the same time in a stretch of land between the Nanthikadal lagoon and the sea, where hundreds of thousands of civilians were trapped in the last bloody months of the conflict.\nThe army said he was killed in battle but human rights groups said he might have been killed after surrendering.\nBritish film-maker Callum Macrae says the photographs of Balachandran Prabhakaran - which show the young boy first alert and unharmed and in the custody of soldiers but then dead, shot five times in the chest - rules out the government's assertion that Balachandran was killed in crossfire.\n\"His death was deliberate and calculated. This is a proof, beyond reasonable doubt, of the execution of a child - not a battlefield death,\" said Mr Macrae. \"The pictures fill in chilling details on the circumstances of his murder - and leave the Sri Lankan government with yet more questions to answer.\"\nBut army spokesman Ruwan Wanigasuriya said the photos showed \"no substantive evidence\", and were being released in Mr Macrae's latest documentary, No Fire Zone (NFZ), that is timed to coincide with a session of the UN Human Rights Council next month.\nIn the past two years, Mr Macrae has made films for the British TV station, Channel 4, using video evidence to allege that the government side committed serious war crimes as it defeated the Tamil Tiger militants in 2009 - allegations always denied by Colombo.\nThe new film is set to be screened at the Geneva Human Rights Film Festival during a UN Human Rights Council meeting next month.\nMeanwhile 133 Sri Lankan Christian clergy, mostly from the former war zone, have signed a letter urging the UN Human Rights Council to pass a strong resolution that is critical of Colombo and will set up an international inquiry into all alleged war crimes.\nThe mainly Tamil churchmen and women say that today the ethnic minority's culture, religions, language and land are being suppressed with what they say is \"an intent to destroy us in whole or part\"."
+  },
+  {
+    "id": "38746843",
+    "reference": "The fiancÃ© of a children's author considered throwing himself off a cliff two months before he was charged with the killing her, a court has heard.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 311,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "ian stewart, 56, denies murdering helen bailey at their home in royston, hertfordshire, in april.",
+    "scores": {
+      "model": {
+        "rouge1": 0.1951219512195122,
+        "rouge2": 0.0,
+        "rougeL": 0.14634146341463417
+      },
+      "baseline": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      }
+    },
+    "article": "Ian Stewart, 56, denies murdering Helen Bailey at their home in Royston, Hertfordshire, in April.\nHer body was found in July, dumped in a cesspit under the garage.\nSt Albans Crown Court heard Mr Stewart told a psychiatric nurse he had thought about taking his own life.\nFollow updates on this story and other Hertfordshire news\nThe nurse Sarah Tooley told the jury she had spoken with Mr Stewart on the phone in May.\nHe had been to visit Broadstairs in Kent where Ms Bailey had a holiday cottage.\n\"He'd had thoughts of jumping off a cliff while he was down there,\" said Ms Tooley.\nEarlier, the court was told Mr Stewart had tried to divert a police search of the garage.\nAccording to a statement from Det Con Hollie Daines, read to the court, Mr Stewart said: \"If searches are going to take place, you wouldn't find anything in the garage.\"\nWhen they arrived, DC Daines said Mr Stewart told her he had considered suicide.\nShe said: \"He appeared to be anxious and uncomfortable with what we were asking of him.\"\nOn the day of Ms Bailey's disappearance, Mr Stewart claimed he found a note from the Electra Brown author saying she had gone to the holiday cottage in Broadstairs.\nAccording to a statement read to the court, he told police: \"If Helen does come back, I don't think I want to be with her any more.\"\nMr Stewart, of Baldock Road, Royston, Hertfordshire, denies charges of murder, preventing a lawful burial, fraud and three counts of perverting the course of justice.\nThe trial continues."
+  },
+  {
+    "id": "39009386",
+    "reference": "A lorry driver who ploughed into a queue of traffic without braking, killing a retired couple, has been jailed for four years and eight months.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 293,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "martyn graham, 58, also seriously injured two other motorists in the crash of the a421 bedford bypass on 12 january 2016.",
+    "scores": {
+      "model": {
+        "rouge1": 0.25641025641025644,
+        "rouge2": 0.05405405405405406,
+        "rougeL": 0.15384615384615383
+      },
+      "baseline": {
+        "rouge1": 0.043478260869565216,
+        "rouge2": 0.0,
+        "rougeL": 0.043478260869565216
+      }
+    },
+    "article": "Martyn Graham, 58, also seriously injured two other motorists in the crash of the A421 Bedford bypass on 12 January 2016.\nA web cam in his cab showed the brake lights ahead for 17 seconds before the collision.\nGraham admitted two counts of causing death by dangerous driving.\nHe also pleaded guilty to two charges of causing serious injury by dangerous driving.\nA collision report said Graham had not reacted or braked at all, and the court heard the cause of his inattention remained a mystery.\nHe was not using a mobile phone, was not tired or ill, and had driven about two million miles over the previous years without incident.\nWayne Cleaver, prosecuting, told Luton Crown Court the couple who died were grandparents Martin Spratt, 70 and his wife Evelyn, 68, of Buckden, Cambridgeshire.\nDavina Stubbs, 54, from Bedford sustained serious injuries and had to be cut free from her Vauxhall Corsa. She now suffers from post-traumatic stress disorder.\nDanny Delasalle, 32 from Stevenage, who was driving a flatbed Transit van, had to wear a neck brace for three and a half months after the crash, the court was told.\nJudge Philip Bartle QC said the crash had \"devastating consequences\" for those involved.\nGraham said later he had no memory of the events leading up to the accident and could not explain why he had not braked.\nIan Bridge, defending, said Graham was thoroughly remorseful and thought of the accident every day and had sleepless nights.\nGraham was also banned from driving for five years."
+  },
+  {
+    "id": "39766334",
+    "reference": "The front-runner in the French presidential election has told the BBC that the EU must reform or face the prospect of \"Frexit\".",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 745,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "pro - eu centrist emmanuel macron made the comments as he and his far - right rival marine le pen held rallies in the last week of campaigning.",
+    "scores": {
+      "model": {
+        "rouge1": 0.16216216216216214,
+        "rouge2": 0.05714285714285715,
+        "rougeL": 0.1081081081081081
+      },
+      "baseline": {
+        "rouge1": 0.20408163265306123,
+        "rouge2": 0.0425531914893617,
+        "rougeL": 0.16326530612244897
+      }
+    },
+    "article": "Pro-EU centrist Emmanuel Macron made the comments as he and his far-right rival Marine Le Pen held rallies in the last week of campaigning.\nFrench voters go to the polls on Sunday to decide between the two.\nAt a rally in a suburb of Paris, Ms Le Pen has meanwhile accused Mr Macron of being merely more of the same.\nMs Le Pen has capitalised on anti-EU feeling, and has promised a referendum on France's membership.\nFrance is braced for mass May Day rallies. Five big unions have urged their members not to vote for Le Pen, though three have stopped short of backing Macron.\n%\nEmmanuel  Macron\n%\nMarine  Le Pen\nPlease enable Javascript to view our poll of polls chart.\nLast updated  April 25, 2017\nThe polling average line  looks at the five most recent national polls and takes the median value, ie, the value between the two figures that are higher and two figures that are lower.\n\"I'm a pro-European, I defended constantly during this election the European idea and European policies because I believe it's extremely important for French people and for the place of our country in globalisation,\" Mr Macron, leader of the recently created En Marche! movement, told the BBC.\n\"But at the same time we have to face the situation, to listen to our people, and to listen to the fact that they are extremely angry today, impatient and the dysfunction of the EU is no more sustainable.\n\"So I do consider that my mandate, the day after, will be at the same time to reform in depth the European Union and our European project.\"\nMr Macron added that if he were to allow the EU to continue to function as it was would be a \"betrayal\".\n\"And I don't want to do so,\" he said. \"Because the day after, we will have a Frexit or we will have [Ms Le Pen's] National Front (FN) again.\"\nThe 39-year-old is leading in the polls by 20 percentage points, and will try to win over more voters when he speaks in north-east Paris later.\nMs Le Pen, 48, has been holding her rally in the working-class Paris suburb of Villepinte.\nReferring to Mr Macron's period as a minister in President Hollande's government, she accused him of being a \"candidate of continuity... littered with the corpses of jobs transferred off-shore, the ruins of bust businesses, and the gaping holes of deficit and debt\".\nMs Le Pen has won support in rural and former industrial areas by promising to retake control of France's borders from the EU and slash immigration.\nEarlier, her estranged father - FN founder Jean-Marie Le Pen - attended a march from the statue of Joan of Arc, a long-time FN icon.\nThe 88-year-old was kicked out of the FN by his daughter two years ago for repeatedly calling the Holocaust a \"detail of history\" - remarks which were preventing Marine Le Pen from putting distance between the party and its past links with anti-Semitism.\nSunday was France's national day of remembrance for the French Jews who were deported to Nazi Germany during the Second World War.\nMr Macron visited Paris's Holocaust memorial to pay his respects, while Ms Le Pen laid a wreath at the World War Two monument in Marseille.\nBut the war remains a difficult area for Ms Le Pen. She suggested earlier this month France was not responsible for a 1942 wartime round-up of 13,000 Jews, who were sent from France to Nazi death camps.\nMeanwhile, Jean-FranÃ§ois Jalkh - the man she named as interim president of the FN while she campaigned - was forced to step down on Tuesday amid claims he had questioned the reality of Nazi gas chambers, which is a crime under French law. He denies wrongdoing."
+  },
+  {
+    "id": "34973380",
+    "reference": "Ireland eased to seven-wicket win over Zimbabwe to top their Women's World Twenty20 qualifying group and set up a semi-final against Scotland.",
+    "summary": "a <unk> <unk> has been arrested in the <unk> of the <unk> <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 170,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "the joyce twins starred as the irish made it three wins out of three in bangkok on tuesday.",
+    "scores": {
+      "model": {
+        "rouge1": 0.05128205128205128,
+        "rouge2": 0.0,
+        "rougeL": 0.05128205128205128
+      },
+      "baseline": {
+        "rouge1": 0.046511627906976744,
+        "rouge2": 0.0,
+        "rougeL": 0.046511627906976744
+      }
+    },
+    "article": "The Joyce twins starred as the Irish made it three wins out of three in Bangkok on Tuesday.\nIsobel bagged four wickets as Zimbabwe were dismissed for a paltry 78 before Ciecilia top-scored with 36 to help Ireland to 79-3 in 15.2 overs.\nVictory over Scotland will secure a place in next year's World Twenty20.\nThe top two teams from the qualifying tournament will take on the game's elite in India.\nIreland have avoided a meeting with tournament favourites Bangladesh but face a tough encounter against the Scots on Thursday.\nZimbabwe also came into Tuesday's game at Terdthai Cricket Ground with a 100% record in Group B but they were outclassed by the Irish.\nIsobel Joyce took 4-20 and Robyn Lewis 2-9 as Zimbabwe were skittled out in 19 overs.\nThe target was easily achieved after Clare Shillington (22) and Cecilia Joyce put on an opening partnership of 48."
+  },
+  {
+    "id": "16021060",
+    "reference": "Wales coach Warren Gatland hailed Shane Williams' late try in their defeat by Australia as a fitting end to the player's career.",
+    "summary": "a man has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 632,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "media playback is not supported on this device",
+    "scores": {
+      "model": {
+        "rouge1": 0.09999999999999999,
+        "rouge2": 0.0,
+        "rougeL": 0.09999999999999999
+      },
+      "baseline": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      }
+    },
+    "article": "Media playback is not supported on this device\nThe wing, 34, scored in the last move of Wales' 24-18 defeat by Australia in Cardiff and was later in tears during a televised interview.\nGatland said that the last-gasp try \"was fantastic for him [Williams]\".\nThe New Zealander also says Wales' fans can look forward with excitement to the 2012 Six Nations and beyond.\n\"You've got to be excited about the Six Nations. I thought it was a really good game of rugby,\" said Gatland.\n\"And I thought we played some great rugby in that first half against one of the best defences in world rugby.\nMedia playback is not supported on this device\n\"They had the best defence at the World Cup - they were hard to break down.\n\"We scored a couple of cracking tries and you've got to be excited about the youth in this team.\n\"Jamie Roberts, now that Shane Williams is gone, is the oldest in that backline at 25 years of age.\n\"There's a good young loose-forward trio, some second-rows are still very young so we've got to be really excited about not just the up-coming Six Nations, but the next cycle and looking forward to building up to 2015.\"\nGatland felt that Leigh Halfpenny's 50th-minute sin-binning was \"unlucky\" and that Australia fully exploited Wales' disadvantage while the full-back was absent.\n\"I felt sorry for Leigh because with the angle he came from and the way the ball bounced he thought it had gone in to [Australia fly-half James] O'Connor's hands and he has not been able to see the ball, but he thought he had the ball at the time,\" Gatland said.\n\"The referee has a different angle and we accept that decision, but unfortunately we conceded 21 points in that period and that's the game.\n\"We got ourselves back into the game, but that 10 minutes has been very costly for us.\"\nHowever, Gatland felt Osprey Williams can look back on a memorable send-off to an outstanding career.\nHe [Shane Williams] is a once-in-a-generation player\nGatland said: \"The game didn't go fantastic for him outside of that [try], but it was a fitting end for someone who's had a fantastic career.\n\"He's won a lot of games from his individual exploits for Wales over the years so to score in the final minute of his final game was a fitting end, I think.\"\nAustralia coach Robbie Deans also paid tribute to Williams.\n\"He is a once-in-a-generation player,\" said former All Black Deans, echoing the thoughts of rugby figures such as Barry John, Graham Henry and Bryan Habana.\n\"What he has achieved in the game no one does really. He deserves every acknowledgement going.\n\"It was a nice way to finish, although I probably wasn't excited at the time until I saw who it was.\n\"He is a quality player and we wish him well. He has contributed to the game of rugby.\n\"He leaves a legacy a lot of players in Welsh rugby will want to follow. It's good for the game.\"\nMedia playback is not supported on this device"
+  },
+  {
+    "id": "34696593",
+    "reference": "A mine, which has been made popular again by the recent BBC series Poldark, is to get a \"facelift\".",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 20,
+    "input_tokens": 267,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "machinery that used to be \" the heart \" of poldark mine is to be restored by cornwall college engineering students.",
+    "scores": {
+      "model": {
+        "rouge1": 0.21621621621621623,
+        "rouge2": 0.05714285714285714,
+        "rougeL": 0.21621621621621623
+      },
+      "baseline": {
+        "rouge1": 0.3157894736842105,
+        "rouge2": 0.05555555555555555,
+        "rougeL": 0.21052631578947367
+      }
+    },
+    "article": "Machinery that used to be \"the heart\" of Poldark Mine is to be restored by Cornwall College engineering students.\nThe tin mine, which is open to the public, is one of the oldest industrial structures in the UK, its owner said.\nIt is believed that the renovation project on the mine at Wendron near Helston could take several years to complete.\nDavid Edwards, who bought it last year, said the machinery on site \"has suffered after 14 years of little or no investment\" but that the recent BBC television series has prompted the need for it to be rejuvenated.\n\"Poldark definitely had an impact for us, it brought more people in buying bookmarks and taking a tour of the mine,\" he said.\n\"The challenge now is to restore the machinery we have on display and get it back in order so that it is more interesting to the public.\n\"This has been a place of industry since the 1400s, one of the oldest industrial structures in the UK, so keeping it going is vital for Cornwall's heritage.\"\nLuke Bazeley, an engineering lecturer at Cornwall College, said: \"We always try to give the students work experience and this is the perfect live project to work on - they've loved visiting the site and finding out more about Cornwall's heritage.\"\nHe added the students will need to do some research to find replacement parts for the machinery."
+  },
+  {
+    "id": "19821003",
+    "reference": "Ed Miliband may have wowed delegates with his \"look - no notes\" speech to the Labour conference but not everyone is going home happy.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 264,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "this afternoon, the labour leader returned to the stage - in shirt sleeves this time - to face questions from his audience.",
+    "scores": {
+      "model": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "baseline": {
+        "rouge1": 0.18604651162790697,
+        "rouge2": 0.0975609756097561,
+        "rougeL": 0.09302325581395349
+      }
+    },
+    "article": "This afternoon, the Labour leader returned to the stage - in shirt sleeves this time - to face questions from his audience.\nOne introduced herself: \"Christina Rees, newly-elected Labour councillor for Bridgend.\"\nSo far so good. But then it got trickier.\n\"And you haven't kissed me, Ed, but you kissed Barbara yesterday and I'm extremely jealous,\" joked Christina.\nA look of mock alarm came over the leader's face as he assured delegates: \"Don't get the wrong idea by the way.\"\nChristina told her leader how Labour had won a by-election in Bettws: \"The Tories only got 12 votes!\"\nEd Miliband started to look concerned: \"Don't give us all the Bridgend results because we might be here.....\"\nHe cut swiftly to his next questioner - Barbara Jones, from Caerphilly, who introduced herself thus: \"I am the lucky one that got the kiss yesterday and I've had so many texts you wouldn't believe it.\"\nHad he not been wearing television make-up, Ed Miliband surely would have blushed. Instead, he briefly referred to delegates as \"comrades\" for the first time, while imploring Barbara to move on.\nBarbara moved on, but 24 hours into the era of \"one nation Labour\" the leader has discovered that you can't please all the people all the time."
+  },
+  {
+    "id": "33578942",
+    "reference": "Iran's stance towards the \"arrogant\" US will not change despite the nuclear deal reached earlier this week, supreme leader Ayatollah Ali Khamenei has said.",
+    "summary": "a <unk> <unk> has been arrested in the <unk> of the <unk> of the <unk> <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 342,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "in a speech marking the end of the islamic holy month of ramadan, he said iran still had sharp differences with the us, above all over the middle east.",
+    "scores": {
+      "model": {
+        "rouge1": 0.14285714285714282,
+        "rouge2": 0.0,
+        "rougeL": 0.09523809523809526
+      },
+      "baseline": {
+        "rouge1": 0.1851851851851852,
+        "rouge2": 0.0,
+        "rougeL": 0.14814814814814817
+      }
+    },
+    "article": "In a speech marking the end of the Islamic holy month of Ramadan, he said Iran still had sharp differences with the US, above all over the Middle East.\nIran would continue to back Syria, Iraq, the Palestinians and \"oppressed people\" in Yemen and Bahrain, he said.\nThe deal on Iran's nuclear programme came after years of negotiations.\nThe agreement limits Iran's nuclear activities for at least 10 years in exchange for the gradual lifting of sanctions which have hampered the country's economy.\n\"Whether the [nuclear] deal is approved or disapproved, we will never stop supporting our friends in the region and the people of Palestine, Yemen, Syria, Iraq, Bahrain and Lebanon,\" Ayatollah Khamenei said.\n\"Even after this deal our policy towards the arrogant US will not change.\"\nThe supreme leader also denied that Iran was intending to create a nuclear bomb.\n\"The Americans say they stopped Iran from acquiring a nuclear weapon,\" he said in his speech at the Mosala mosque in Tehran.\n\"They know it's not true. We had a fatwa [religious ruling] declaring nuclear weapons to be religiously forbidden under Islamic law. It had nothing to do with the nuclear talks.\n\"We have repeatedly said we don't negotiate with the US on regional or international affairs; not even on bilateral issues.\n\"There are some exceptions like the nuclear programme that we negotiated with Americans to serve our interests... US policies in the region are diametrically opposed with Iran's policies.\"\nThe supreme leader said it was now necessary for Iranian politicians to scrutinise the nuclear agreement and make sure that Iran's national interests were being preserved.\nCorrespondents say that Ayatollah Khamenei's views are in contrast to the acclaim that the accord has received from President Hassan Rouhani and Foreign Minister Mohammad Javad Zarif."
+  },
+  {
+    "id": "39792394",
+    "reference": "A plea has been made to trace the mother of a baby whose remains were found in a plastic bag at a nature reserve a year ago.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 219,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "police now have a dna profile for the mother of the girl whose bones were discovered by a member of the public at washlands nature reserve in wakefield.",
+    "scores": {
+      "model": {
+        "rouge1": 0.29268292682926833,
+        "rouge2": 0.10256410256410257,
+        "rougeL": 0.24390243902439024
+      },
+      "baseline": {
+        "rouge1": 0.39999999999999997,
+        "rouge2": 0.11320754716981132,
+        "rougeL": 0.36363636363636365
+      }
+    },
+    "article": "Police now have a DNA profile for the mother of the girl whose bones were discovered by a member of the public at Washlands nature reserve in Wakefield.\nForensic analysis of the remains suggest they had been left in the area some time before October 2015.\nA post-mortem examination was inconclusive, police said.\nLive updates on this story and others from around Yorkshire\nThe bones were found in a blue plastic bag wrapped in a pair of dark leggings or trousers, which had a drawstring at the waist and were from Matalan, police said.\nThey were discovered just off a towpath leading from Welbeck Lane on 3 May last year.\nWest Yorkshire Police said it was believed the baby was born at full term.\nDet Ch Insp Nicola Bryar, from the homicide and major inquiry team, said the DNA profile of the mother meant several people had been ruled out of the inquiry.\nShe said: \"Twelve months on we continue to appeal for the mother of this baby to come forward.\n\"While she may not require medical assistance, she will have suffered deep trauma and may very well be in need of some counselling and professional emotional support.\""
+  },
+  {
+    "id": "34978823",
+    "reference": "Exeter went top of the Premiership table after a thrilling win over Wasps.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk> in the <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 573,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "the chiefs secured a bonus point before the break as thomas waldrom scored two tries and jack nowell and mitch lees also crossed the whitewash.",
+    "scores": {
+      "model": {
+        "rouge1": 0.13333333333333333,
+        "rouge2": 0.0,
+        "rougeL": 0.06666666666666667
+      },
+      "baseline": {
+        "rouge1": 0.10526315789473685,
+        "rouge2": 0.0,
+        "rougeL": 0.10526315789473685
+      }
+    },
+    "article": "The Chiefs secured a bonus point before the break as Thomas Waldrom scored two tries and Jack Nowell and Mitch Lees also crossed the whitewash.\nFrank Halai replied for Wasps on the stroke of half-time and Ashley Johnson and Lorenzo Cittadini scored after the restart to pull the home side level.\nWaldrom then completed his hat-trick before Moray Low's late try secured a convincing victory for the visitors.\nExeter put in a clinical display in the first half, scoring four tries in the first 34 minutes for a 27-6 lead, with Jimmy Gopperth kicking two penalties for Wasps in reply.\nBut George Smith's grubber kick allowed Halai to score in the corner right on the half-time whistle and Gopperth converted to make it 27-13 at the break.\nJohnson and Cittadini powered over to drag Wasps level on 52 minutes but Chiefs number eight Waldrom crashed over to seal his hat-trick and put Exeter back ahead.\nAfter losing Henry Slade to a knee injury midway through the second half, Exeter asserted their control and Low bundled over for their sixth try of the afternoon.\nThe Chiefs will be replaced at the top of the table if unbeaten Saracens beat Newcastle Falcons on Sunday.\nWasps director of rugby Dai Young:\n\"Today was a real leveller and brought us back down to earth.\n\"We were beaten by a very good Exeter team that looked to be better than us in all departments. Sometimes you just have to put your hand up and say that.\n\"We were hugely disappointing in the driving at the line-out and that is something we pride ourselves on. Today Exeter made it look easy.\n\"You've got to give them credit but in saying that we have to be better than we were today. It tends to happen when people start saying nice things about you and you have to be careful not to believe it.\"\nExeter director of rugby Rob Baxter:\n\"The performance was very good. Credit to Wasps, I was surprised how well they fought back into it.\n\"Wasps have had some big emotional performances in the last few weeks. They are draining and sometimes it's hard to hit the field with that same intensity.\n\"Our challenge was to try and put a bit of pressure on Wasps with our line speed, put pressure on their scoreboard and see if they had been drained by those two previous games.\"\nWasps: Piutau; Tagicakibau, Daly, Jacobs, Halai; Gopperth, Simpson; Mullan, Johnson, Cittadini, Davies, Gaskell, Jones, Smith, Thompson.\nReplacements: Shervington, McIntyre, Cooper-Wooley, Myall, Hughes, Simpson, Jackson, Leiua.\nExeter: Dollman; Nowell, Slade, Hill, Short; Steenson, Chudley; Moon, Yeandle (capt), Francis, Lees, Parling, Johnson, Salvi, Waldrom.\nReplacements: Taione, Rimmer, Low, Welch, White, Lewis, Whitten, Woodburn.\nReferee: Greg Garner.\nFor the latest rugby union news follow @bbcrugbyunion on Twitter."
+  },
+  {
+    "id": "18177049",
+    "reference": "Planned cuts to library services in a West Yorkshire town have been scrapped following campaigns by residents.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 140,
+    "used_tokens": 140,
+    "truncated": false,
+    "baseline": "kirklees council had been consulting on plans to replace paid staff at seven sites in huddersfield with volunteers.",
+    "scores": {
+      "model": {
+        "rouge1": 0.1935483870967742,
+        "rouge2": 0.06896551724137931,
+        "rougeL": 0.12903225806451615
+      },
+      "baseline": {
+        "rouge1": 0.22857142857142856,
+        "rouge2": 0.0,
+        "rougeL": 0.17142857142857143
+      }
+    },
+    "article": "Kirklees Council had been consulting on plans to replace paid staff at seven sites in Huddersfield with volunteers.\nProtesters who gathered outside a council meeting on Wednesday said a survey had showed 66% of people were opposed to the plan.\nThe council later said there would be no changes for three years. Campaigners said the decision was \"wonderful\".\nThe changes would have affected libraries at Honley, Golcar, Slaithwaite, Lepton, Kirkheaton, Denby Dale and Shepley.\nCampaigner June Jones said replacing professional library staff with volunteers was not sustainable and was likely to have led to library closures.\nMs Jones, of Save Slaithwaite Library, said: \"It's wonderful for our communities and we are going to be drinking champagne for the next week.\""
+  },
+  {
+    "id": "32319478",
+    "reference": "A rugby player killed on his way home from a match had been racing his car with another vehicle shortly before it crashed, an inquest has heard.",
+    "summary": "a <unk> <unk> has been arrested in the <unk> of the <unk> <unk> of the <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 19,
+    "input_tokens": 436,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "mark davey, 33, from luton, died from severe head and brain injuries after his audi hit a roundabout on the a6 at wixams, bedfordshire, last september.",
+    "scores": {
+      "model": {
+        "rouge1": 0.13636363636363638,
+        "rouge2": 0.0,
+        "rougeL": 0.0909090909090909
+      },
+      "baseline": {
+        "rouge1": 0.1509433962264151,
+        "rouge2": 0.0,
+        "rougeL": 0.07547169811320754
+      }
+    },
+    "article": "Mark Davey, 33, from Luton, died from severe head and brain injuries after his Audi hit a roundabout on the A6 at Wixams, Bedfordshire, last September.\nThe driver of the Porsche he was seen racing against, who failed to stop, has never been traced.\nAmpthill Coroner's Court heard both cars reached speeds of up to 80 mph.\nMr Davey, who was a company director at Indigo Residential estate agents in Luton, played as a winger for Luton Rugby Club.\nHe was driving home after an away game against Bedford Swifts on 13 September when the crash happened.\nIt is believed he was racing his Audi R8 against a black Porsche 911, which successfully navigated the roundabout Mr Davey's car hit.\nWilliam White, from Elstow, who was a passenger in another car, said he saw both vehicles swapping lanes and undertaking, with the Porsche driver gesturing and waving in his mirror.\nMr Davey tried to overtake the Porsche which blocked the Audi, said Mr White, who \"saw the car airborne followed by debris and smoke\".\nThe victim's car hit the roundabout at about 48 mph, propelling it into the air before it landed on its roof, the court heard.\nCollision investigator PC Bob Wagstaff, told the inquest the two cars were racing but \"there was no obvious contact between the cars and that conditions were good and the road surface was in good order\".\nBedfordshire coroner Tom Osborne concluded Mr Davey died as a result of a road traffic collision.\n\"The message from this inquest should be that speed doesn't just result in points or a lost licence or a written off car, loss of job or prison... it results in death,\" he said.\nAfter the inquest, Mr Davey's father Chris said he hoped his son's death would act as a warning to those tempted to speed.\n\"We just do not realise our vulnerability,\" he said.\n\"If it makes one person not chase another car then my son's life has not been in vain.\"\nHe said he still hoped the Porsche driver would be identified.\n\"I know if the cars had been the other way round Mark would have stood there next to you and would have comforted your loved onesâ€¦ even today you can come forward,\" he said."
+  },
+  {
+    "id": "34772819",
+    "reference": "A community group has agreed a deal to take over a former Powys pub following concerns it was going to be turned into a well-known supermarket.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 264,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "in may, punch taverns halted its plans for the corn exchange, in crickhowell, after protests which led to villagers launching their own bid to buy it.",
+    "scores": {
+      "model": {
+        "rouge1": 0.1951219512195122,
+        "rouge2": 0.0,
+        "rougeL": 0.1951219512195122
+      },
+      "baseline": {
+        "rouge1": 0.11320754716981132,
+        "rouge2": 0.0,
+        "rougeL": 0.07547169811320754
+      }
+    },
+    "article": "In May, Punch Taverns halted its plans for The Corn Exchange, in Crickhowell, after protests which led to villagers launching their own bid to buy it.\nIn a statement, Corn Exchange Action Group said they were thrilled Punch Taverns had agreed the deal.\nAbout 180 people will become joint-owners after it is signed.\nThe plan is to set up a new company, Corn Exchange Crickhowell Ltd, to try to secure planning permission to turn the building into independent shops with flats above.\nThe group said enough money has been pledged to cover the agreed price of £300,000 plus VAT, but \"more funds will probably be needed to refurbish the building\".\nDean Christy, chairman of Corn Exchange Community Investment Group, who has been leading the negotiations with Punch Taverns, said: \"This is great news for everyone who wants to ensure the future of our High Street.\"\nEmma Bevan, chair of the action group, said: \"We were right to stand up against the plans for a supermarket in our High Street - now we can create something which will make our community proud.\"\nIn a statement, Punch Taverns said: \"We recognise the strength of feeling in Crickhowell about the town centre and its independent traders and we at Punch are delighted that we have been able to reach an agreement, subject to contract, which satisfies all sides.\""
+  },
+  {
+    "id": "36376666",
+    "reference": "Wales Under-20 Grand Slam winners Shaun Evans and Dafydd Hughes have signed their first professional contracts with Scarlets.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 91,
+    "used_tokens": 91,
+    "truncated": false,
+    "baseline": "hooker hughes, 20, featured for llandovery during the 2015 - 16 season while 19 - year - old flanker evans has played for scarlets ' under - 18 side.",
+    "scores": {
+      "model": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "baseline": {
+        "rouge1": 0.23255813953488372,
+        "rouge2": 0.0,
+        "rougeL": 0.13953488372093023
+      }
+    },
+    "article": "Hooker Hughes, 20, featured for Llandovery during the 2015-16 season while 19-year-old flanker Evans has played for Scarlets' Under-18 side.\nBoth players have been included in Wales' squad for June's Junior World Championship.\nWales play Ireland, Georgia and New Zealand in Pool A in Manchester.\n\"They both enjoyed a very successful Six Nations campaign and will take confidence into the forthcoming World Championships,\" Scarlets general manager of rugby Jon Daniels said."
+  },
+  {
+    "id": "17204297",
+    "reference": "Migrant workers will need to earn at least £35,000 to qualify for settlement in the UK, says the Home Office.",
+    "summary": "a man has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 15,
+    "input_tokens": 982,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "home secretary theresa may said the change - from april 2016 - would help cut the number of non - europeans and their dependants granted settlement each year from 60, 000 to 20, 000.",
+    "scores": {
+      "model": {
+        "rouge1": 0.058823529411764705,
+        "rouge2": 0.0,
+        "rougeL": 0.058823529411764705
+      },
+      "baseline": {
+        "rouge1": 0.23076923076923075,
+        "rouge2": 0.04,
+        "rougeL": 0.07692307692307691
+      }
+    },
+    "article": "Home Secretary Theresa May said the change - from April 2016 - would help cut the number of non-Europeans and their dependants granted settlement each year from 60,000 to 20,000.\nThe pay threshold will apply to people wanting to remain permanently after more than five years working in the UK.\nThose who don't qualify will be ordered to leave the UK after six years.\nThe pay threshold is the first time that a British government has imposed an economic test on the right to settlement in the UK. For decades, settlement has been granted on the basis of length of time living in - and ties to - the UK, recognising that people who have been living in the country for five years have made it their permanent home.\nPrime Minister David Cameron says he wants to reduce annual net migration to \"tens of thousands\" from the current level of around 250,000.\nIt is aiming to bring the figure, which includes students and the families of visa holders, to below 100,000 by 2015 - a year before the latest restriction is due to come into force.\nIn a written statement to Parliament, Mrs May said: \"Until now, settlement has been a virtually automatic consequence of five years' residence in the UK as a skilled worker. Those who have settled have tended to be less well paid and lower-skilled than those who have not.\n\"And the volumes of migrant workers settling have reached record levels in recent years.\"\nAccording to official figures, in 1997 fewer than 10,000 migrant workers and their dependants were granted settlement, but by 2010 this had risen to 84,000.\nMrs May said: \"So in future, we will exercise control to ensure that only the brightest and best remain permanently.\"\nThe £35,000 earnings threshold will be waived for any \"shortage occupations\" if official advisers tell ministers that the UK needs more workers with skills or training.\nScientists and researchers in PhD level jobs will also be exempt from the earnings test.\nNicola Dandridge of Universities UK, said: \"The government has responded to the concerns... by exempting PhD-level jobs from the new pay threshold for settlement.\n\"We argued strongly that such international academics and researchers should be made exempt from any pay threshold on the basis that their salaries are not comparable to those of highly skilled migrants working in other sectors.\n\"If we are to continue to produce Nobel Prize-winning research and groundbreaking work, we must offer a welcoming environment to the best academics from around the world.\"\nThe government says it will also restrict the arrival of foreign domestic workers to those who are travelling with their employers, such as diplomats or business people temporarily working in the UK.\nMrs May said: \"We recognise that the ODW (overseas domestic worker) routes can at times result in the import of abusive employer/employee relationships to the UK.\n\"It is important that those who use these routes to bring their staff here understand what is and is not acceptable. So we will be strengthening pre-entry measures to ensure that domestic workers and their employers understand their respective rights and responsibilities.\"\nUnder the new rules, overseas domestic workers who come to the UK with their employer must leave after six months. Those working in diplomats' households can stay for up to five years. The workers will not be able to extend their stay, switch employer, sponsor dependants or seek settlement.\nShadow home secretary Yvette Cooper said of the new salary cap: \"People should only be allowed to settle in this country under these rules if they can pay their way, live by our rules and contribute value to our country. We need strict controls, properly enforced, and all of the mainstream parties should agree on that.\n\"However, there is still a massive gap between the Tory-led Government's rhetoric and reality. New rules will have no impact if they are not properly enforced.\"\nMigration 'bounce' warning\nUK Independence Party home affairs spokesman, Gerard Batten MEP, said the government was \"posturing\" on immigration because any measures cannot apply to EU citizens.\nHe said: \"The solution is for Britain to take back control of its immigration policy so that we can decide who we admit, for how long, and under what conditions. We can only do that we leave the EU and repudiate the European Court of Justice.\"\nThe government says it is making progress towards its plan to cut net migration to tens of thousands a year - the balance between those arriving and those leaving.\nBut on WednesdayOxford University experts predictedthat even if ministers hit the target by the end of the Parliament, net migration could very quickly \"bounce\" up again.\nResearchers at the Migration Observatory said current cuts were affecting groups of migrants who were less likely to stay in the UK for the long-term, such as students.\nIn turn, that meant that the UK would start receiving proportionally more migrants who would want to settle for the long-term than leave. If that happened, said the report, migration cuts would \"essentially evaporate\" following 2015."
+  },
+  {
+    "id": "34647475",
+    "reference": "A 15-year-old girl has suffered a serious head injury after being hit by a car on a pedestrian crossing in Dundee.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 52,
+    "used_tokens": 52,
+    "truncated": false,
+    "baseline": "the teenager was walking on the ancrum road crossing, near the junction with ancrum drive, when she was hit by a black ford fiesta at about 17: 20 on monday.",
+    "scores": {
+      "model": {
+        "rouge1": 0.27027027027027023,
+        "rouge2": 0.0,
+        "rougeL": 0.2162162162162162
+      },
+      "baseline": {
+        "rouge1": 0.18867924528301885,
+        "rouge2": 0.0784313725490196,
+        "rougeL": 0.15094339622641512
+      }
+    },
+    "article": "The teenager was walking on the Ancrum Road crossing, near the junction with Ancrum Drive, when she was hit by a black Ford Fiesta at about 17:20 on Monday.\nShe is receiving treatment at Ninewells Hospital.\nPolice Scotland have appealed for witnesses to contact them."
+  },
+  {
+    "id": "36997275",
+    "reference": "League One side Bury have signed goalkeeper Paul Rachubka on a one-year deal following his release by Bolton.",
+    "summary": "a <unk> <unk> has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 16,
+    "input_tokens": 77,
+    "used_tokens": 77,
+    "truncated": false,
+    "baseline": "rachubka joined bolton in september 2015, but made only eight appearances for the club before being leaving at the end of last season.",
+    "scores": {
+      "model": {
+        "rouge1": 0.06060606060606061,
+        "rouge2": 0.0,
+        "rougeL": 0.06060606060606061
+      },
+      "baseline": {
+        "rouge1": 0.09523809523809525,
+        "rouge2": 0.0,
+        "rougeL": 0.09523809523809525
+      }
+    },
+    "article": "Rachubka joined Bolton in September 2015, but made only eight appearances for the club before being leaving at the end of last season.\nThe 35-year-old former Manchester United trainee has played over 350 career games in spells with 16 clubs.\nThe Shakers start the new league season with a home game against recently-relegated Charlton on Saturday.\nFind all the latest football transfers on our dedicated page."
+  },
+  {
+    "id": "35472926",
+    "reference": "A boy with a rare sleeping illness caused by a swine flu vaccine has won £120,000 in damages.",
+    "summary": "a man has been arrested in a <unk> <unk> in a <unk> <unk>.",
+    "stop_reason": "end_token",
+    "output_steps": 15,
+    "input_tokens": 599,
+    "used_tokens": 150,
+    "truncated": true,
+    "baseline": "josh hadfield, 10, from frome in somerset, developed narcolepsy after receiving the pandemrix vaccine six years ago.",
+    "scores": {
+      "model": {
+        "rouge1": 0.3125,
+        "rouge2": 0.0,
+        "rougeL": 0.18749999999999997
+      },
+      "baseline": {
+        "rouge1": 0.1111111111111111,
+        "rouge2": 0.0,
+        "rougeL": 0.05555555555555555
+      }
+    },
+    "article": "Josh Hadfield, 10, from Frome in Somerset, developed narcolepsy after receiving the Pandemrix vaccine six years ago.\nHe was awarded the money after appealing against the government which had initially refused to pay as he was not \"severely disabled\" enough.\nHis mother Caroline Hadfield said winning was a \"huge relief\".\nFamilies are entitled to £120,000 through the Vaccine Damage Payments Scheme, but only if they can prove \"severe\" disability.\nJosh's narcolepsy was triggered after he was given the H1N1 2009 influenza vaccine, known as Pandemrix, made by GlaxoSmithKline, in January 2010.\nHe also suffers from cataplexy, which affects muscle control, but he had shown no symptoms of the illness before being vaccinated.\nMs Hadfield said: \"It will help secure Josh's future. It's just a shame we had to jump through this amount of hoops to get this far.\"\nShe said her son was \"coping\" and had to have \"one to two sleeps\" during the school day.\n\"Josh has had to work incredibly hard because he misses lessons due to sleep and medical appointments,\" she said.\nShe added he had also had a large weight gain caused by the condition and his medication.\nThe Hadfield's solictor Suzanne Williams said she was \"incredibly pleased\" for Josh: \"To succeed in the appeal, we had to satisfy the tribunal that he had a 60% disablement or more and they, in fact, concluded that he was 72% disabled based upon his present symptoms.\n\"They were also critical of the medical evidence provided by the secretary of state which they considered had not taken into account the whole picture.\"\nPandemrix was most widely used in the UK during the 2009-10 flu pandemic and given to almost a million British children between six months and five years old.\nA spokesman for GlaxoSmithKline said: \"We remain committed to carrying out additional research into the potential role of Pandemrix in the development of narcolepsy.\n\"We are also supporting ongoing work from other experts and organisations investigating reported cases of the condition.\"\nThe vaccine, which is no longer used, has also been linked to narcolepsy in children from Finland, Sweden and Ireland.\nMatthew Hill, Points West Health Correspondent\nThe link between Pandemrix and narcolepsy was first suggested by studies in Finland and Sweden where a review of 75 children who developed the disorder had a tenfold increased risk of the condition within six months of having the jab.\nThis was confirmed by another study in 2012 in Ireland showing a 13-fold increase in youngsters between five and 19 years of age.\nThere are about 100 other cases in the pipeline, so it seems the awarding of £120,000 to Josh Hadfield is only the start.\nNarcolepsy facts\n• Narcolepsy is a rare illness, with around 10 new cases per million people every year\n• The main symptom is falling asleep suddenly\n• The cause of narcolepsy remains unclear\n• Some people may be predisposed to the condition by their genetics\n• Suggested initial triggers include infections such as measles or mumps, accidents and the hormonal changes that take place in puberty\n• It most often begins between the ages of 15 and 30"
+  }
+]
