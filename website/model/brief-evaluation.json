@@ -1,0 +1,38 @@
+{
+  "dataset": "abisee/cnn_dailymail",
+  "version": "3.0.0",
+  "revision": "96df5e686bee6baa90b8bee7c28b81fa3fa6223d",
+  "seed": 91,
+  "articles": {
+    "train": 16000,
+    "validation": 500,
+    "test": 500
+  },
+  "sentence_examples": 557409,
+  "mean_f1": {
+    "validation": {
+      "previous": {
+        "rouge1": 0.3978277955249935,
+        "rouge2": 0.1650800111930436,
+        "rougeL": 0.25146536711309647
+      },
+      "brief": {
+        "rouge1": 0.41551930733190107,
+        "rouge2": 0.18418500445366381,
+        "rougeL": 0.26631558855043375
+      }
+    },
+    "test": {
+      "previous": {
+        "rouge1": 0.3859946681988506,
+        "rouge2": 0.1574511883272779,
+        "rougeL": 0.24208737708940364
+      },
+      "brief": {
+        "rouge1": 0.40462271789784204,
+        "rouge2": 0.17411754655200257,
+        "rougeL": 0.25609535973029224
+      }
+    }
+  }
+}

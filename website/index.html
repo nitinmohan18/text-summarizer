@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f8f3">
-<meta name="description" content="Explore Foldmark, a browser-based text summarization studio featuring a custom-trained Seq2Seq LSTM, sentence extraction, and held-out model evaluation.">
+<meta name="theme-color" content="#f6f5f0">
+<meta name="description" content="Explore Foldmark, a browser-based text summarization studio featuring a trained sentence ranker, Seq2Seq LSTM, and held-out model evaluation.">
 <meta property="og:title" content="Foldmark — Text summarization studio">
 <meta property="og:description" content="Try a trained recurrent neural network and explore the experiment behind its summaries.">
 <meta property="og:type" content="website"><meta property="og:image" content="/art.webp">
@@ -18,52 +18,52 @@
 </header>
 <main id="content" class="shell" tabindex="-1">
 <section id="studio" class="view">
-  <div class="hero">
-    <div class="intro"><div class="kicker"><i class="swatch"></i> Text summarization lab</div>
-      <h1>The short<br><em>version.</em></h1>
-      <p>Turn an article into a short read. Explore sentence extraction and a neural network trained from scratch.</p>
+  <div class="studio-intro">
+    <div><h1>Article <em>summarizer.</em></h1><p>Find the essential sentences in an English article, then check them in context.</p></div>
+    <div class="folio" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="writing-sheet" aria-labelledby="source-title">
+    <div class="sheet-heading"><h2 id="source-title"><label for="article">Your article</label></h2><button id="example" class="quiet">Use an example</button></div>
+    <textarea id="article" maxlength="60000" placeholder="Paste your text here…" spellcheck="false" aria-describedby="count"></textarea>
+    <div class="counter"><span id="count">0 words</span><button id="clear" class="text-btn" disabled>Clear</button></div>
+    <div class="controls">
+      <label for="method">Model<select id="method"><option value="brief">Source brief</option><option value="rnn">Seq2Seq LSTM</option></select></label>
+      <label id="length-label" for="length">Length<select id="length"><option value="short">Short</option><option value="standard" selected>Standard</option><option value="detailed">Detailed</option></select></label>
+      <button class="primary" id="generate">Summarize</button>
     </div>
-    <figure class="hero-art"><img src="./art.webp" width="1024" height="640" fetchpriority="high" alt="A folded stack of chartreuse and lavender paper"></figure>
-  </div>
-  <div class="section-head"><h2>Summarization studio</h2><span class="device">Runs on your device</span></div>
-  <div class="workspace">
-    <section class="panel editor"><div class="panel-head"><h3><label for="article">Source text</label></h3><button id="example" class="quiet">Load example</button></div>
-      <textarea id="article" maxlength="60000" placeholder="Paste an English article here…" spellcheck="false" aria-describedby="count"></textarea>
-      <div class="counter"><span id="count">0 words</span><button id="clear" class="text-btn" disabled>Clear</button></div>
-      <div class="controls"><label for="method">Method<select id="method"><option value="extract">Key sentences</option><option value="rnn">Seq2Seq LSTM</option></select></label>
-      <button class="primary" id="generate">Summarize</button></div>
-    </section>
-    <section class="panel output"><div class="panel-head"><h3>Summary</h3><button class="quiet" id="copy" disabled>Copy</button></div>
-      <div id="empty" class="empty"><i class="paper-symbol" aria-hidden="true"></i><strong>Your summary appears here</strong><span>Add text and select Summarize.</span></div>
-      <div id="answer" hidden><p id="generated"></p><p id="details"></p></div>
-      <p id="status" role="status" aria-live="polite"></p>
-    </section>
-  </div>
+  </section>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="answer" class="result-sheet" hidden tabindex="-1" aria-labelledby="result-title">
+    <div class="sheet-heading"><h2 id="result-title">Your summary</h2><button class="quiet" id="copy" disabled>Copy text</button></div>
+    <div id="generated"></div><p id="details"></p>
+  </section>
 </section>
 <section id="evaluation" class="view secondary" hidden>
-  <div class="kicker"><i class="swatch"></i> Model evaluation</div><h1>The results.</h1>
-  <p class="lede">How well does the recurrent model capture the reference summary? Compare its scores with the first sentence of each held-out article.</p>
+  <h1>Evaluation.</h1><p class="lede">Held-out results for the two models in the studio. Each comparison uses the same articles and reference highlights within its dataset.</p>
+  <section class="panel report"><h2>Source brief on CNN/DailyMail</h2><p>500 test articles, scored against editorial highlights. Values are average per-article F1. Higher values indicate more overlapping words and phrases.</p>
+  <table><thead><tr><th>Metric</th><th>Source brief</th><th>Previous extractor</th></tr></thead><tbody id="brief-scores"></tbody></table></section>
+  <h2 class="subhead">Seq2Seq LSTM on XSum</h2>
   <div id="numbers" class="metrics"></div>
   <div class="report-grid"><section class="panel report"><h2>Held-out performance</h2>
     <p>Mean per-article ROUGE F1 on a 0–1 scale. Higher scores indicate more overlap with the reference.</p>
     <table><thead><tr><th>Metric</th><th>LSTM</th><th>First sentence</th></tr></thead><tbody id="scores"></tbody></table>
   </section><section class="panel report"><h2>Learning curve</h2><p>Cross-entropy per target token across training epochs.</p>
     <img src="./loss.png" loading="lazy" decoding="async" class="chart" alt="Training and validation loss decrease across ten epochs. Epoch ten has the lowest validation loss."></section></div>
-  <section class="note"><h2>How key sentences compare</h2><p>On the same 500 articles, the studio’s key-sentence method scored <strong>0.1937 ROUGE-1</strong>, <strong>0.0282 ROUGE-2</strong>, and <strong>0.1263 ROUGE-L</strong>. It selects up to three sentences, so its output can be longer than the first-sentence baseline.</p></section>
   <section class="note"><h2>What the scores miss</h2><p>The LSTM produced 41 distinct summaries across 500 articles. Every prediction contained an unknown-word marker. It sometimes introduced an arrest in stories about unrelated events. Sentence extraction is available in the studio for a source-grounded comparison.</p></section>
 </section>
 <section id="project" class="view secondary" hidden>
-  <div class="kicker"><i class="swatch"></i> Project notes</div><h1>Inside Foldmark.</h1>
-  <p class="lede">A natural language processing portfolio project that follows a news article from tokenization to a generated summary.</p>
+  <h1>Project notes.</h1><p class="lede">Foldmark runs two compact news summarization models directly on your device.</p>
+  <section class="panel report"><h2>Source brief</h2><p>A supervised sentence ranker learns from 16,000 CNN/DailyMail articles and their highlights. It scores each sentence, favors coverage of distinct details, and returns the selected passages in source order. The numbered references open their exact locations in your article.</p><a class="inline-link" href="https://huggingface.co/datasets/abisee/cnn_dailymail">CNN/DailyMail dataset</a></section>
+  <h2 class="subhead">The original assignment</h2>
   <div class="project-grid"><section class="panel report"><h2>How it works</h2><dl>
     <dt>Tokenize the article</dt><dd>Normalize the text and map tokens to a shared 6,000-entry vocabulary learned from training examples.</dd>
     <dt>Encode the source</dt><dd>An LSTM reads up to 150 tokens and passes its final hidden and cell states to the decoder.</dd>
     <dt>Generate the summary</dt><dd>The decoder chooses one token at a time, stopping at the end token or after 40 steps.</dd>
   </dl></section>
-  <section class="panel report tinted"><h2>Built for the browser</h2><p>The original model was trained in PyTorch on XSum news articles. Its exported weights power the live demo in a background worker. Your article stays in this browser tab.</p><p>The separate key-sentence method ranks sentences using shared content words, lead position, and coverage of new details and presents the selected sentences in their original order.</p>
+  <section class="panel report tinted"><h2>Built for the browser</h2><p>The original model was trained in PyTorch on XSum news articles. Its exported weights power the live demo in a background worker. Your article stays in this browser tab.</p><p>The Source brief ranker and the recurrent model use separate training datasets. Switch models in the studio to try both approaches.</p>
   <a class="inline-link" href="https://github.com/nitinmohan18/text-summarizer">Explore the repository</a></section></div>
   <div class="note"><h2>Training &amp; evaluation</h2><p>Training used 5,000 articles with 500 each for validation and testing. Validation loss determined which checkpoint was used in the studio.</p><a href="#evaluation" class="inline-link">View evaluation</a></div>
 </section>
 </main>
-<footer class="shell"><span>Foldmark</span><span>Seq2Seq text summarization</span><a href="#project">About the project</a></footer>
+<footer class="shell"><span>Foldmark</span><span>On-device summarization</span><a href="#project">About the project</a></footer>
 </body></html>

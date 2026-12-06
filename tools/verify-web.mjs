@@ -4,6 +4,7 @@ import {readFile} from "node:fs/promises";
 import {gunzipSync} from "node:zlib";
 import {loadModel} from "../website/inference.mjs";
 import {extract} from "../website/extract.mjs";
+import {makeBrief} from "../website/brief.mjs";
 
 const read = path => readFile(new URL(path, import.meta.url));
 const json = async path => JSON.parse(await read(path));
@@ -24,4 +25,18 @@ for (const backend of [module, null]) {
 }
 assert.equal(extract("Teams planted trees. Teams planted trees."), "Teams planted trees.");
 assert.equal(extract(""), "");
+const ranker = await json("../website/model/brief-ranker.json");
+for (const row of cases) {
+  for (const [length, limit] of [["short",1],["standard",3],["detailed",5]]) {
+    const brief = makeBrief(row.article, ranker, length);
+    assert.ok(brief.length > 0 && brief.length <= limit);
+    let previous = -1;
+    for (const passage of brief) {
+      assert.equal(row.article.slice(passage.start,passage.end), passage.sentence);
+      assert.ok(passage.start > previous);
+      previous = passage.end - 1;
+    }
+  }
+}
+assert.deepEqual(makeBrief("   ",ranker),[]);
 console.log(`Passed both inference backends on ${cases.length} saved outputs and extraction edge cases.`);

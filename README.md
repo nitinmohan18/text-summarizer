@@ -2,9 +2,9 @@
 
 ## Foldmark portfolio website
 
-The [website](website/index.html) runs the trained LSTM and a separate key-sentence extractor entirely in the browser. Its Evaluation view includes the held-out scores and learning curve. The Project view explains how the model was built.
+The [website](website/index.html) defaults to **Source brief**, a supervised sentence ranker for English news. Choose a length, generate a brief, and select a numbered reference to highlight its exact source passage. The original XSum Seq2Seq LSTM is available from the model selector. Both models run in a local browser worker.
 
-From the repository root, start a local preview with `python -m http.server 4187 --bind 127.0.0.1 --directory website`, then open [the studio](http://127.0.0.1:4187/).
+From the repository root, run `npm run dev` and open [the studio](http://127.0.0.1:4173/). This command uses Python's built-in static server. No npm dependencies are needed. Press Ctrl+C in the terminal to stop it.
 
 ### Deploy on Vercel
 
@@ -17,11 +17,21 @@ The browser downloads the model weights on the first LSTM request. Deployment re
 
 ### Web performance and quality
 
+Source brief was trained on 16,000 articles from two official CNN/DailyMail 3.0 training shards and evaluated on 500 validation articles and 500 separate test articles. The compact gradient-boosted model learns from 557,409 sentences, using overlap with editor-written highlights as the training target. The browser combines those scores with a penalty for repeated content. Standard length selects up to three source sentences. An extracted sentence can still need surrounding context, particularly for pronouns and quotes. [Dataset and pinned revision](https://huggingface.co/datasets/abisee/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d)
+
+| CNN/DailyMail test set, mean F1 | Previous extractor | Source brief |
+| --- | ---: | ---: |
+| ROUGE-1 | 0.3860 | 0.4046 |
+| ROUGE-2 | 0.1575 | 0.1741 |
+| ROUGE-L | 0.2421 | 0.2561 |
+
+To reproduce the ranker and metrics, install the Python requirements and use Node 20+ and curl. From the repository root run `.\.venv\Scripts\python.exe tools/train_brief.py`. Training caches the pinned data under `.cache/cnn-3/`. The website ships just the ranker (about 44 KB) and evaluation results. On the test machine, median ranking time was 1.35 ms in Node after loading the model. This excludes network and rendering time.
+
 The worker expands losslessly compressed weights once, then uses WebAssembly SIMD for matrix multiplication. A JavaScript kernel handles browsers without SIMD. The versioned weight file supports immutable caching across visits. The checked-in module can be rebuilt with WABT using `wat2wasm tools/matvec.wat -o website/matvec.wasm`. Run `node tools/verify-web.mjs` to compare both implementations with the bundled review predictions.
 
 On this Windows machine, a local Node benchmark over the 500 held-out articles measured median inference at 69.8 ms before and 6.3 ms after optimization. The corresponding 95th percentiles were 102.1 ms and 9.4 ms. These are compute timings after model initialization. They exclude network time. All 500 SIMD predictions matched the original PyTorch outputs.
 
-The updated extractor favors news leads, shared topic words, and coverage of distinct details. It removes duplicate sentences and preserves source order. On the same 500 test articles, ROUGE-1 F1 increased from 0.1787 to 0.1937 and ROUGE-L from 0.1228 to 0.1263. ROUGE-2 decreased from 0.0305 to 0.0282.
+The previous heuristic extractor remains the baseline for comparisons. Its separate XSum test scores were 0.1937 ROUGE-1, 0.0305 → 0.0282 ROUGE-2 after its earlier revision, and 0.1263 ROUGE-L.
 
 **Portfolio description**
 
