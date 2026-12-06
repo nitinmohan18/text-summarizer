@@ -49,7 +49,7 @@ function finish(result, mode) {
   $("generate").textContent = "Summarize";
   const output = $("generated");
   output.replaceChildren();
-  if (mode === "brief") {
+  if (result.passages) {
     const passages = result.passages;
     passages.forEach((passage, i) => {
       const line = document.createElement("p");
@@ -63,6 +63,18 @@ function finish(result, mode) {
     });
     summaryText = passages.map(p => p.sentence).join(" ");
     $("details").textContent = words(summaryText).length + " words · Select a number to see the original passage.";
+    if (mode === "rnn") {
+      $("details").textContent = result.summary
+        ? "Showing Source brief because the LSTM produced unknown words."
+        : "Showing Source brief because the LSTM returned an empty prediction.";
+      const experiment = document.createElement("details");
+      const label = document.createElement("summary");
+      label.textContent = "Inspect original LSTM prediction";
+      const raw = document.createElement("p");
+      raw.textContent = result.summary || "(Empty prediction)";
+      experiment.append(label, raw);
+      output.append(experiment);
+    }
   } else {
     summaryText = result.summary;
     output.textContent = summaryText || "The decoder emitted its end token immediately.";

@@ -3,6 +3,10 @@ import {loadModel} from "./inference.mjs";
 import {makeBrief} from "./brief.mjs";
 
 let predict, ranker;
+async function sourceBrief(text, length) {
+  ranker ??= await readAsset("./model/brief-ranker.json").then(r => r.json());
+  return makeBrief(text, ranker, length);
+}
 async function readAsset(path) {
   const response = await fetch(new URL(path, import.meta.url), {
     signal: typeof AbortSignal.timeout === "function" ? AbortSignal.timeout(45000) : undefined
@@ -13,8 +17,7 @@ async function readAsset(path) {
 self.onmessage = async ({data}) => {
   try {
     if (data.mode === "brief") {
-      ranker ??= await readAsset("./model/brief-ranker.json").then(r => r.json());
-      self.postMessage({result:{passages:makeBrief(data.text,ranker,data.length)}});
+      self.postMessage({result:{passages:await sourceBrief(data.text,data.length)}});
       return;
     }
     if (!predict) {
@@ -27,7 +30,11 @@ self.onmessage = async ({data}) => {
       const weights = await new Response(stream).arrayBuffer();
       predict = loadModel(metadata, weights, module);
     }
-    self.postMessage({result: predict(data.text)});
+    const result = predict(data.text);
+    if (!result.summary.trim() || result.summary.includes("<unk>")) {
+      result.passages = await sourceBrief(data.text, "standard");
+    }
+    self.postMessage({result});
   } catch (error) {
     self.postMessage({error: error.message});
   }
